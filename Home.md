@@ -1,0 +1,3 @@
+Welcome to the school-managent-system wiki!
+Every school has its own website at /s/<school>. The administrator fills it in under School website: colour, photos, headline, facilities, programmes, numbers, comments from parents and contact details. Parts left empty are not shown, and student numbers appear only after the school agrees. News comes from notices marked "Everyone and the school's website"; the photo section shows gallery items ticked for the website. Photos are made smaller in the browser before they are sent.
+developed by emmanuel inambao
